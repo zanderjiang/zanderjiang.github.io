@@ -11,16 +11,21 @@ I am a master's student in Computer Science at [Carnegie Mellon University](http
 
 My research focuses on machine learning systems, particularly efficient LLM inference and infrastructure for reinforcement learning.
 
-{% include base_path %}
-
 Publications
 ======
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+
+**FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems**<br>
+Shanli Xing, Yiyan Zhai, **Alexander Jiang**, Yixin Dong, Yong Wu, Zihao Ye, Charlie Ruan, Yingyi Huang, Yineng Zhang, Liangsheng Yin, Aksara Bayyapu, Luis Ceze, Tianqi Chen<br>
+*MLSys 2026*<br>
+[[Paper]](https://arxiv.org/abs/2601.00227)
 
 Blog Posts
 ======
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
+
+**IsoExec: Unified Execution to Eliminate Trainer-Inference Mismatch in SkyRL**<br>
+*vLLM Blog, August 2026*<br>
+[[Post]](https://vllm.ai/blog/2026-08-21-isoexec)
+
+**FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems**<br>
+*FlashInfer Blog, October 2025*<br>
+[[Post]](https://flashinfer.ai/2025/10/21/flashinfer-bench.html)
