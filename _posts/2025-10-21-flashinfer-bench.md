@@ -1,6 +1,7 @@
 ---
 title: "FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems"
 date: 2025-10-21
+reading_time: 15
 permalink: /posts/2025/10/flashinfer-bench/
 link: https://flashinfer.ai/2025/10/21/flashinfer-bench.html
 comments: false
