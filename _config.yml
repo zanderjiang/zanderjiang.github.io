@@ -141,14 +141,17 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_image                 : "profile.jpg" # Social media default site image
+og_description           : "Alexander Jiang is a master's student in Computer Science at Carnegie Mellon University and a student researcher at the UC Berkeley Sky Computing Lab, working on machine learning systems."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person # Person or Organization (defaults to Person)
+  name                   : "Alexander Jiang" # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://x.com/JiangAlexander1"
+    - "https://www.linkedin.com/in/akj2"
+    - "https://github.com/zanderjiang"
 
 
 # Analytics
