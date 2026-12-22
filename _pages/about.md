@@ -14,6 +14,11 @@ My research focuses on machine learning systems, particularly efficient LLM infe
 Publications
 ======
 
+**IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems**<br>
+**Alexander Jiang**&#42;, Han-Ju Chen&#42;, Jia-Wei Jiang&#42;, Charlie Ruan, Shushi Hong, Sumanth Hegde, Eric Tang, Philipp Moritz, Lingxiao Ma, Tianqi Chen, Ion Stoica (&#42;equal contribution)<br>
+*arXiv preprint, December 2026*<br>
+[[Paper]](https://arxiv.org/abs/2612.27534)
+
 **FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems**<br>
 Shanli Xing, Yiyan Zhai, **Alexander Jiang**, Yixin Dong, Yong Wu, Zihao Ye, Charlie Ruan, Yingyi Huang, Yineng Zhang, Liangsheng Yin, Aksara Bayyapu, Luis Ceze, Tianqi Chen<br>
 *MLSys 2026*<br>
